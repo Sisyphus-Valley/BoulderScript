@@ -2,7 +2,7 @@
 
 **Write the draft. Fix it tomorrow.**
 
-A lightweight, offline screenwriting and story-development app. Built with the Python standard library only (Tkinter + SQLite). No account, no network, no pip installs to run it.
+A lightweight, offline screenwriting and story-development app for Windows. Built as a self-contained desktop application with local SQLite storage—no account, no internet connection, and no installation required.
 
 ![Screenplay editor in dark theme](screenshots/editor-dark.png)
 
@@ -29,23 +29,13 @@ A lightweight, offline screenwriting and story-development app. Built with the P
 
 ## Install
 
-**Windows:** download `BoulderScript.exe` from the [Releases](../../releases) page and double-click it. If Windows shows “Windows protected your PC”, choose *More info → Run anyway*, only if you downloaded it from this repository.
+**Windows:** download `BoulderScript.exe` from the [Releases](../../releases) page and double-click it. Put `BoulderScript.exe` in any folder of your choice (such as `Documents`)—there is nothing else to install.
 
-**Build it yourself:** install Python 3.9+ with Tkinter, then double-click `Setup.pyw`. It downloads PyInstaller once if needed.
-
-**Run from source:**
-
-    python -m boulderscript
-
-On Linux you may need `sudo apt install python3-tk`.
+If Windows shows “Windows protected your PC”, choose *More info → Run anyway* (only if you downloaded it directly from this repository).
 
 ## Documentation
 
 See the [User Guide](BoulderScript_User_Guide.pdf). It does not yet cover comics, stage and audio plays, presentations, TV series or page templates.
-
-## Tests
-
-    python -m unittest discover -s tests
 
 ## Not built yet
 
@@ -53,4 +43,4 @@ Relationship graph, timeline view, PDF import, ODT export, AI assistant, collabo
 
 ## Licence
 
-Freeware, all rights reserved. See [LICENSE](LICENSE). The English word list is from pyspellchecker (MIT); see [its licence](boulderscript/words_LICENSE.txt).
+Freeware, all rights reserved. See [LICENSE](LICENSE). The built-in English word list is derived from `pyspellchecker` (MIT License).
