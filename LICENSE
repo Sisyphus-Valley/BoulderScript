@@ -1,0 +1,14 @@
+Copyright (c) 2026 Aditya Chakor. All rights reserved.
+
+You may download and use BoulderScript free of charge, for personal or
+commercial writing. You keep all rights to what you write with it.
+
+You may not copy, modify, redistribute or sell the software or its source
+code without written permission, except as GitHub's Terms of Service allow
+(viewing and forking on GitHub).
+
+The software is provided "as is", without warranty of any kind. The author
+is not liable for any damage or data loss arising from its use.
+
+Third-party component: boulderscript/words_en.json.gz comes from
+pyspellchecker and is under the MIT License (boulderscript/words_LICENSE.txt).
