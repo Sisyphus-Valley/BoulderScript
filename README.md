@@ -1,5 +1,9 @@
 # BoulderScript
 
+### ⬇️ Download for Windows
+**[Download BoulderScript.exe (v0.1.0)](../../releases/latest/download/BoulderScript.exe)** *(12.5 MB — No installation required)*  
+Or view all versions on the **[Releases page](../../releases)**.
+
 **Write the draft. Fix it tomorrow.**
 
 A lightweight, offline screenwriting and story-development app for Windows. Built as a self-contained desktop application with local SQLite storage—no account, no internet connection, and no installation required.
